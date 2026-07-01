@@ -1,0 +1,352 @@
+canonical_identifier: bkk:krp/KR6r0134/T/v1
+canonical_location: https://kanripo.org/bkk/KR6r0134/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 廣清涼傳
+  identifiers:
+    krp: KR6r0134
+    cbeta: T51n2099
+    cbeta_old_id: T51n2099
+    authorityid: CA0002596
+    json_key: T2099
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T51/T51n2099.xml
+    old_id: T51n2099
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6r0134_000-T.yaml, hash: 'sha256:8ee739b968ce49b6da4ea54e660b8ca7ccc94810c007ba96d5aaf308509433e2'}
+  - {seq: 1, filename: KR6r0134_001-T.yaml, hash: 'sha256:d50b5ee2f853e29bf959df4b3f684724b4ba708f6fa3f75038e122f095a4527f'}
+  - {seq: 2, filename: KR6r0134_002-T.yaml, hash: 'sha256:390f2481aa89a37b2e3a9810c2460207e583a2aaeeeb3ba9a55d19999dfbd154'}
+  - {seq: 3, filename: KR6r0134_003-T.yaml, hash: 'sha256:daa6cfa98ddd2eb6c4be9c7eee5225aa581a66165112d468e8ef7a14eabcb6d7'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6r0134_000-T.markers.yaml, hash: 'sha256:edf63a1958a4513d67c5d4ee50393722a1a22851d0433954b7b9508ae218990b'}
+  - {seq: 1, role: markers, filename: assets/KR6r0134_001-T.markers.yaml, hash: 'sha256:3941588bd42ace61068da880f0ad850175e70698b85fb53a836ee6d8356e015b'}
+  - {seq: 2, role: markers, filename: assets/KR6r0134_002-T.markers.yaml, hash: 'sha256:bfca573b5da2251cd23de20fae16c55b81238f38d2c53b9024529e26c8981d43'}
+  - {seq: 3, role: markers, filename: assets/KR6r0134_003-T.markers.yaml, hash: 'sha256:4a0b387eb93d0af2779d6b3cea7bbb6b4c5fab93e564852db9ec6b0882dbeaf5'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6r0134_T_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 廣清涼傳序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0134_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 10522
+  label: 廣清涼傳卷上
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0134_T_001-mulu-1
+    span:
+    - body
+    - 82
+    - 82
+  label: 1 菩薩生地見聞功德
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0134_T_001-mulu-2
+    span:
+    - body
+    - 2237
+    - 2237
+  label: 2 菩薩應化總別機緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0134_T_001-mulu-3
+    span:
+    - body
+    - 2845
+    - 2845
+  label: 3 菩薩何時至此山中
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0134_T_001-mulu-4
+    span:
+    - body
+    - 3685
+    - 3685
+  label: 4 清涼山得名所因
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0134_T_001-mulu-5
+    span:
+    - body
+    - 5533
+    - 5533
+  label: 5 五臺四埵右聖行跡
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0134_T_001-mulu-6
+    span:
+    - body
+    - 5950
+    - 5950
+  label: 6 五臺境界寺名聖跡
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0134_T_001-mulu-7
+    span:
+    - body
+    - 7243
+    - 7243
+  label: 7 釋五臺諸寺方所
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0134_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 12916
+  label: 廣清涼傳卷中
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0134_T_002-mulu-1
+    span:
+    - body
+    - 129
+    - 129
+  label: 8 菩薩化身為貧女
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0134_T_002-mulu-2
+    span:
+    - body
+    - 484
+    - 484
+  label: 9 天女三昧姑
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0134_T_002-mulu-3
+    span:
+    - body
+    - 814
+    - 814
+  label: 10 安生塑真容菩薩
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0134_T_002-mulu-4
+    span:
+    - body
+    - 1613
+    - 1613
+  label: 11 牛雲和尚求聰明
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0134_T_002-mulu-5
+    span:
+    - body
+    - 2350
+    - 2350
+  label: 12 佛陀波利入金剛窟
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0134_T_002-mulu-6
+    span:
+    - body
+    - 2912
+    - 2912
+  label: 13 無著和尚入化般若寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0134_T_002-mulu-7
+    span:
+    - body
+    - 4672
+    - 4672
+  label: 14 神英和尚入化法華院
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0134_T_002-mulu-8
+    span:
+    - body
+    - 5122
+    - 5122
+  label: 15 道義和尚入化金閣寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0134_T_002-mulu-9
+    span:
+    - body
+    - 6336
+    - 6336
+  label: 16 法照和尚入化竹林寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0134_T_002-mulu-10
+    span:
+    - body
+    - 9435
+    - 9435
+  label: 17 亡身徇道俗
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0134_T_002-mulu-11
+    span:
+    - body
+    - 10711
+    - 10711
+  label: 18 州牧宰官歸信
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0134_T_002-mulu-12
+    span:
+    - body
+    - 11498
+    - 11498
+  label: 19 高德僧事跡
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0134_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 11588
+  label: 廣清涼傳卷下
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0134_T_003-mulu-1
+    span:
+    - body
+    - 6031
+    - 6031
+  label: 20 高德尼事跡
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0134_T_003-mulu-2
+    span:
+    - body
+    - 6874
+    - 6874
+  label: 21 宋僧所覩靈異
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0134_T_003-mulu-3
+    span:
+    - body
+    - 8399
+    - 8399
+  label: 22 靈異蘽木
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0134_T_003-mulu-4
+    span:
+    - body
+    - 8714
+    - 8714
+  label: 23 大聖文殊師利古今讚頌
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0134_T_003-mulu-5
+    span:
+    - body
+    - 8714
+    - 8714
+  label: 文殊像讚
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0134_T_003-mulu-6
+    span:
+    - body
+    - 9408
+    - 9408
+  label: 文殊師利讚
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0134_T_003-mulu-7
+    span:
+    - body
+    - 9473
+    - 9473
+  label: 文殊像讚
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0134_T_003-mulu-8
+    span:
+    - body
+    - 9545
+    - 9545
+  label: 文殊師利讚
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0134_T_003-mulu-9
+    span:
+    - body
+    - 9701
+    - 9701
+  label: 續遺
+  type: mulu
+  level: 1
+hash: sha256:92a6d51476acb0c4d7f1194250a58a9c17dae30805c16c9f5b7504f1ee5e2e36
